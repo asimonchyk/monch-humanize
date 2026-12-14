@@ -1,0 +1,29 @@
+name: Bad rewrite or bug
+description: The skill produced a poor rewrite, changed the meaning, or did not trigger.
+labels: [bug]
+body:
+  - type: textarea
+    id: input
+    attributes:
+      label: Input text
+      description: The text you asked Claude to humanize (an excerpt is fine). Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What you got
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where you used it
+      description: Claude app, Claude Code, or other; plus the plugin version.
+      placeholder: Claude Code, monch-humanize 1.0.0
