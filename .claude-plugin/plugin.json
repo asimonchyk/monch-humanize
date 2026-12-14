@@ -1,0 +1,29 @@
+{
+  "name": "monch-humanize",
+  "displayName": "Monch Humanize",
+  "version": "1.0.0",
+  "description": "Rewrites AI-generated text so it reads like a person wrote it, while keeping its meaning, facts and intent. Removes robotic phrasing and common AI tells, adapts tone to the audience, and reports what changed.",
+  "author": {
+    "name": "Aliaksandr Simonchyk",
+    "url": "https://github.com/asimonchyk"
+  },
+  "homepage": "https://github.com/asimonchyk/monch-humanize",
+  "repository": "https://github.com/asimonchyk/monch-humanize",
+  "supportUrl": "https://github.com/asimonchyk/monch-humanize/issues",
+  "documentationUrl": "https://github.com/asimonchyk/monch-humanize#readme",
+  "privacyPolicyUrl": "https://github.com/asimonchyk/monch-humanize/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "network": {
+    "hosts": []
+  },
+  "keywords": [
+    "writing",
+    "humanize",
+    "editing",
+    "rewrite",
+    "tone",
+    "style",
+    "de-ai"
+  ]
+}

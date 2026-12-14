@@ -1,0 +1,29 @@
+name: Bad rewrite or bug
+description: The rewrite changed the meaning, still sounds like AI, ignored your instructions, or the skill did something wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: input
+    attributes:
+      label: Input text
+      description: The text you asked Claude to humanize, and any instructions you gave (tone, length, audience). Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What Claude returned
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What was wrong, for example a changed fact, a missed AI tell, the wrong tone or language.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      placeholder: monch-humanize 1.0.0, Claude Code 2.x or Claude app, model

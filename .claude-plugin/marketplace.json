@@ -1,0 +1,24 @@
+{
+  "name": "monch-plugins",
+  "owner": {
+    "name": "Aliaksandr Simonchyk",
+    "url": "https://github.com/asimonchyk"
+  },
+  "metadata": {
+    "description": "Monch plugin for Claude: Monch Humanize, by Aliaksandr Simonchyk."
+  },
+  "plugins": [
+    {
+      "name": "monch-humanize",
+      "source": "./",
+      "description": "Rewrites AI-generated text so it reads like a person wrote it, while keeping its meaning, facts and intent. Removes robotic phrasing and common AI tells, adapts tone to the audience, and reports what changed.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Aliaksandr Simonchyk"
+      },
+      "license": "MIT",
+      "keywords": ["writing", "humanize", "editing", "rewrite", "tone", "style", "de-ai"],
+      "category": "productivity"
+    }
+  ]
+}

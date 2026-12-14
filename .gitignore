@@ -1,0 +1,21 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+*.plugin
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Local tool runtime folders
+.github/modernize/
